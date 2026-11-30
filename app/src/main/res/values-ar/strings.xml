@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">أكاديمية الزهراء للبنات</string>
+    <string name="brand_connect_title">أكاديمية الزهراء للبنات</string>
+    <string name="brand_academy_subtitle">أكاديمية الزهراء للبنات</string>
+    <string name="brand_academy_arabic">أكاديمية الزهراء للبنات</string>
+    <string name="auth_welcome_headline">أكاديمية الزهراء للبنات</string>
+    <string name="boot_sanctuary_message">جاري الدخول إلى أكاديمية الزهراء للبنات…</string>
+    <string name="logout_dialog_title">تسجيل الخروج من أكاديمية الزهراء للبنات؟</string>
+    <string name="chat_read_more">قراءة المزيد</string>
+    <string name="chat_show_less">عرض أقل</string>
+</resources>

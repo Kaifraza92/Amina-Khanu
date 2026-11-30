@@ -1,0 +1,145 @@
+{
+  "_comment": "Al Zuhra Academy Android APK Allowed Domains & Paths Config. Serve live at https://alzuhraacademy.in/app-allowed-routes.json and bundle a copy in Android assets/app-allowed-routes.json.",
+  "version": "1.0.0",
+  "app": {
+    "name": "Al Zuhra Academy Portal",
+    "package_name": "in.alzuhraacademy.portal",
+    "home_url": "https://chat.alzuhraacademy.in/",
+    "login_url": "https://alzuhraacademy.in/login.php",
+    "auth_callback_scheme": "alzuhra",
+    "auth_callback_host": "auth",
+    "remote_config_url": "https://alzuhraacademy.in/app-allowed-routes.json"
+  },
+  "allowed_in_app": [
+    {
+      "host": "chat.alzuhraacademy.in",
+      "allow_all_paths": true,
+      "allowed_path_prefixes": [
+        "/"
+      ]
+    },
+    {
+      "host": "alzuhraacademy.in",
+      "allow_all_paths": false,
+      "allowed_path_prefixes": [
+        "/dashboard",
+        "/dashboard/",
+        "/student",
+        "/teacher",
+        "/admin",
+        "/member",
+        "/receipt",
+        "/invoice",
+        "/marksheet",
+        "/result",
+        "/meeting",
+        "/chat",
+        "/login",
+        "/logout",
+        "/forgot-password",
+        "/verify-receipt",
+        "/api/",
+        "/assets/",
+        "/__/auth/",
+        "/firebase-messaging-sw.js",
+        "/sw.js"
+      ]
+    },
+    {
+      "host": "auth.alzuhraacademy.in",
+      "allow_all_paths": false,
+      "allowed_path_prefixes": [
+        "/login",
+        "/logout",
+        "/forgot-password",
+        "/__/auth/",
+        "/api/",
+        "/assets/"
+      ]
+    }
+  ],
+  "android_app_links": {
+    "_note": "Links matching these hosts & prefixes when tapped in Chrome, WhatsApp, Gmail, or SMS should open directly inside the APK via android:autoVerify='true' + /.well-known/assetlinks.json",
+    "rules": [
+      {
+        "scheme": "https",
+        "host": "chat.alzuhraacademy.in",
+        "path_prefixes": [
+          "/"
+        ]
+      },
+      {
+        "scheme": "https",
+        "host": "alzuhraacademy.in",
+        "path_prefixes": [
+          "/dashboard",
+          "/student",
+          "/teacher",
+          "/admin",
+          "/member",
+          "/receipt",
+          "/invoice",
+          "/marksheet",
+          "/result",
+          "/meeting",
+          "/chat"
+        ]
+      }
+    ]
+  },
+  "external_browser_rules": {
+    "_note": "Even on alzuhraacademy.in, these public marketing/shop pages open in the user's default browser / Chrome Custom Tabs instead of inside the Portal APK WebView.",
+    "hosts": [
+      "shop.alzuhraacademy.in",
+      "wa.me",
+      "api.whatsapp.com",
+      "www.youtube.com",
+      "youtu.be",
+      "zoom.us",
+      "meet.google.com"
+    ],
+    "alzuhra_public_prefixes": [
+      "/courses",
+      "/course",
+      "/articles",
+      "/article",
+      "/blogs",
+      "/qna",
+      "/donate",
+      "/donation",
+      "/shop",
+      "/faculty",
+      "/teachers",
+      "/naat",
+      "/notices",
+      "/syllabus",
+      "/about",
+      "/contact",
+      "/admission",
+      "/privacy",
+      "/terms"
+    ]
+  },
+  "payment_gateway": {
+    "_note": "Cashfree Web SDK v3 popup/redirect hosts, bank ACS/OTP domains, and UPI intent schemes.",
+    "allowed_payment_hosts": [
+      "sdk.cashfree.com",
+      "payments.cashfree.com",
+      "checkout.cashfree.com",
+      "api.cashfree.com",
+      "sandbox.cashfree.com"
+    ],
+    "allow_bank_3ds_redirects_when_payment_active": true,
+    "upi_intent_schemes": [
+      "upi",
+      "tez",
+      "gpay",
+      "phonepe",
+      "paytmmp",
+      "bhim",
+      "cred",
+      "amazonpay",
+      "intent"
+    ]
+  }
+}

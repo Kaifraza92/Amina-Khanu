@@ -1,0 +1,6 @@
+{
+  "name": "Al Zuhra Academy",
+  "description": "Native Android portal for Al Zuhra Academy featuring Al Zuhra Connect learning circles, 24-hour circle stories, offline Room archive, native FCM alerts, and unified PHP Dashboard WebView.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

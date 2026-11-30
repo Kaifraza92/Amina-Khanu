@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Al Zuhra Academy</string>
+    <string name="brand_connect_title">Al Zuhra Academy</string>
+    <string name="brand_academy_subtitle">Al Zuhra Academy</string>
+    <string name="brand_academy_arabic">أكاديمية الزهراء للبنات</string>
+    <string name="boot_sanctuary_message">Entering Al Zuhra Academy…</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome_headline">Al Zuhra Academy</string>
+    <string name="auth_welcome_subtitle">Learning circles, academic announcements, and unified student portal access.</string>
+    <string name="auth_sign_in_credentials">Sign In with Student / Faculty ID</string>
+    <string name="auth_sign_in_portal_google">Portal / Google Sign-In</string>
+    <string name="auth_username_label">Username, Email, or Phone</string>
+    <string name="auth_password_label">Password</string>
+    <string name="auth_submit_login">Sign In</string>
+    <string name="auth_error_missing_fields">Please enter both username and password.</string>
+    <string name="auth_kickout_title">Signed Out</string>
+    <string name="auth_kickout_message">You were signed out because your account was logged in on another device.</string>
+    <string name="auth_kickout_ack">Sign In Again</string>
+
+    <!-- Circles & Stories -->
+    <string name="circles_search_placeholder">Search learning circles…</string>
+    <string name="circles_empty_search">No matching circles found.</string>
+    <string name="circles_empty_assigned">No active batches assigned.</string>
+    <string name="stories_section_label">Status Updates</string>
+    <string name="stories_empty">No recent status updates.</string>
+    <string name="stories_add_label">Add Status</string>
+    <string name="stories_reply_placeholder">Reply to status…</string>
+    <string name="stories_publish_button">Publish Status</string>
+    <string name="stories_caption_placeholder">Add a caption (optional)…</string>
+
+    <!-- Chat Thread -->
+    <string name="chat_empty_state">No messages in this circle yet. Say Salaam or post questions to commence discussions.</string>
+    <string name="chat_composer_placeholder">Write a message…</string>
+    <string name="chat_search_placeholder">Search messages…</string>
+    <string name="chat_fee_pay_button">Pay Fees</string>
+    <string name="chat_fee_restricted_default">Messaging is restricted until pending tuition fees are cleared.</string>
+    <string name="chat_upcoming_default">This learning circle has not started yet.</string>
+    <string name="chat_completed_default">This completed circle is now read-only.</string>
+    <string name="chat_delete_title">Delete Message?</string>
+    <string name="chat_delete_confirm">Delete</string>
+    <string name="chat_delete_message">This message will be removed for everyone in this circle.</string>
+    <string name="chat_forward_title">Forward to Circle</string>
+    <string name="chat_forward_confirm">Confirm Forward</string>
+    <string name="chat_select_circle_prompt">Select a learning circle to begin.</string>
+    <string name="chat_read_more">Read more</string>
+    <string name="chat_show_less">Show less</string>
+    <string name="chat_copy_text">Copy Text</string>
+    <string name="chat_copied_toast">Message copied to clipboard</string>
+    <string name="chat_message_info">Message Info &amp; Read Receipts</string>
+    <string name="chat_seen_by">Read by</string>
+    <string name="chat_delivered_to">Delivered to</string>
+    <string name="chat_no_receipts_yet">No read receipts recorded yet.</string>
+    <string name="chat_scroll_to_bottom">Jump to latest messages</string>
+    <string name="chat_active_now_singular">1 active now</string>
+    <string name="chat_active_now_plural">%1$d active now</string>
+
+    <!-- Attachments & Media -->
+    <string name="attach_camera">Camera</string>
+    <string name="attach_gallery">Gallery (Photos &amp; Videos)</string>
+    <string name="attach_document">Document</string>
+    <string name="attach_audio">Audio</string>
+    <string name="media_preview_caption">Add a caption…</string>
+    <string name="media_loading_image">Loading image…</string>
+    <string name="media_save_success">Saved to device storage.</string>
+
+    <!-- Circle Info -->
+    <string name="circle_info_title">Circle Info</string>
+    <string name="circle_tab_media">Media</string>
+    <string name="circle_tab_documents">Documents</string>
+    <string name="circle_tab_audio">Audio</string>
+    <string name="circle_tab_members">Members</string>
+    <string name="circle_members_search">Search students…</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance_section">Appearance &amp; Typography</string>
+    <string name="settings_dark_mode">Dark Sanctuary Theme</string>
+    <string name="settings_urdu_font_title">Urdu &amp; Arabic Script Font</string>
+    <string name="settings_urdu_font_amiri">Amiri</string>
+    <string name="settings_urdu_font_mirza">Mirza</string>
+    <string name="settings_urdu_font_preview">أكاديمية الزهراء للبنات — السلام علیکم</string>
+    <string name="settings_notifications_section">Push Notifications</string>
+    <string name="settings_push_global">Enable Push Notifications</string>
+    <string name="settings_push_sync">Sync FCM Token</string>
+    <string name="settings_muted_circles">Per-Circle Mute Controls</string>
+    <string name="settings_cache_section">Offline Archive &amp; Media Cache</string>
+    <string name="settings_clear_cache">Clear Media Cache</string>
+    <string name="settings_account_section">Account &amp; Session</string>
+    <string name="settings_sign_out">Sign Out</string>
+    <string name="logout_dialog_title">Sign Out of Al Zuhra Academy?</string>
+    <string name="logout_dialog_message">Your session, local offline archive, media cache, and dashboard cookies on this device will be cleared.</string>
+    <string name="logout_dialog_confirm">Sign Out</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Admin Users -->
+    <string name="admin_users_title">Admin User Management</string>
+    <string name="admin_users_search">Search name, username, phone…</string>
+    <string name="admin_users_open_details">Open Full Admin Portal</string>
+    <string name="admin_edit_save">Save Changes</string>
+
+    <!-- Dashboard WebView -->
+    <string name="dashboard_title">Academy Dashboard</string>
+    <string name="dashboard_back_to_chat">Back to Chat</string>
+    <string name="dashboard_print_pdf">Print / Save PDF</string>
+    <string name="dashboard_refresh">Refresh</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_alerts_name">Al Zuhra Alerts</string>
+    <string name="notif_channel_alerts_desc">Class reminders, urgent academic notices, and general alerts.</string>
+    <string name="notif_channel_chat_name">Learning Circle Messages</string>
+    <string name="notif_channel_chat_desc">Real-time messages and replies from your learning circles.</string>
+    <string name="notif_channel_announcements_name">Announcements &amp; Campaigns</string>
+    <string name="notif_channel_announcements_desc">Academy announcements, leaderboard updates, and notices.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_dashboard">Open Academy Dashboard</string>
+    <string name="cd_admin_users">Manage users</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_circle_info">Circle information and shared media</string>
+    <string name="cd_attach">Attach media or document</string>
+    <string name="cd_send">Send message</string>
+    <string name="cd_download">Download file</string>
+    <string name="cd_forward">Forward</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_reply">Reply</string>
+    <string name="cd_play_pause">Play or pause audio</string>
+    <string name="cd_logo">Al Zuhra Academy Logo</string>
+    <string name="cd_group_logo">Al Zuhra Academy Circle Icon</string>
+</resources>
